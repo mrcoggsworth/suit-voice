@@ -1,0 +1,9 @@
+/.venv/
+/assets/
+/core/target/
+__pycache__/
+*.wav
+*.part
+.env
+.env.*
+.DS_Store
